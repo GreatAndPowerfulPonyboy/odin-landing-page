@@ -104,3 +104,21 @@ body {
   justify-content: center;
   align-items: center;
 }
+
+img.card {
+  width: 150px;
+  height: 150px;
+  border: solid blue;
+  border-radius: 12px;
+}
+
+.cardtext {
+  max-width: 150px;
+  color: grey;
+}
+
+.cardholder {
+  display: flex;
+  gap: 32px;
+  justify-content: center;
+}
