@@ -55,9 +55,15 @@ body {
   margin-bottom: 30px;
 }
 
-.secondary {
+.secondary,
+.secondary-text {
   color: #E5E7EB;
   font-size: 18px;
+}
+
+
+.secondary-text {
+  margin-bottom: 8px;
 }
 
 .logo {
@@ -74,4 +80,13 @@ body {
 
 .left {
   max-width: 700px;
+}
+
+.signup {
+  background-color: #3882F6;
+  border-radius: 4px;
+  padding: 4px 24px;
+  border: none;
+  color: #F9FAF8;
+  font-weight: 600;
 }
