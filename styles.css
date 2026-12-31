@@ -36,7 +36,8 @@ body {
   padding-bottom: 40px;
 }
 
-.hero {
+.hero,
+footer {
   background-color: #1F2937;
 }
 
@@ -133,6 +134,7 @@ img.card {
   margin-left: auto;
   margin-right: auto;
   padding: 48px;
+  margin-bottom: 48px;
 }
 
 p.quotation {
@@ -145,4 +147,47 @@ p.quotation {
 p.quotationsource {
   margin-left: 500px;
   font-weight: 700;
+}
+
+div.CTA {
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: #3882F6;
+  border-radius: 8px;
+  padding: 48px;
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 48px;
+}
+
+p.CTA {
+  font-weight: 700;
+  font-size: 20px;
+  color: white;
+}
+
+
+div.CTAButtonHolder {
+  display: flex;
+  align-items: flex-end;
+}
+
+button.CTAButton {
+  border: solid white;
+  background-color: inherit;
+  border-radius: 4px;
+  color: white;
+  padding: 8px 16px;
+}
+
+footer {
+  padding: 60px;
+}
+
+footer p {
+  max-width: 300px;
+  margin-left: auto;
+  margin-right: auto;
+  color: white;
 }
